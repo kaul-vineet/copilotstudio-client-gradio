@@ -1,0 +1,8 @@
+python-dotenv
+gradio
+msal
+aiohttp
+keyring
+cryptography
+microsoft-agents-activity
+microsoft-agents-copilotstudio-client
